@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/feedkit)](https://pypi.org/project/feedkit/)
 [![Python](https://img.shields.io/pypi/pyversions/feedkit)](https://pypi.org/project/feedkit/)
-[![License](https://img.shields.io/github/license/QuartzUnit/feedkit)](https://github.com/QuartzUnit/feedkit/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-34%20passed-brightgreen)]()
 
 > [English](README.md)
@@ -216,4 +216,4 @@ feedkit-mcp                    # stdio MCP 서버 시작
 
 ## 라이선스
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) (MIT + No Claude)

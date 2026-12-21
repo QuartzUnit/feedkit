@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/feedkit)](https://pypi.org/project/feedkit/)
 [![Python](https://img.shields.io/pypi/pyversions/feedkit)](https://pypi.org/project/feedkit/)
-[![License](https://img.shields.io/github/license/QuartzUnit/feedkit)](https://github.com/QuartzUnit/feedkit/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-34%20passed-brightgreen)]()
 
 > [한국어 문서](README.ko.md) · [llms.txt](llms.txt)
@@ -328,7 +328,7 @@ Feeds behind hard paywalls (Bloomberg, FT, WSJ, Barron's) and feeds with aggress
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) (MIT + No Claude)
 
 <!-- mcp-name: io.github.QuartzUnit/feedkit -->
 

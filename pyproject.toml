@@ -7,7 +7,8 @@ name = "feedkit"
 version = "0.1.1"
 description = "RSS/Atom feed collection with 444 curated feeds. Python MCP server included."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "QuartzUnit" }]
 keywords = ["rss", "atom", "feed", "news", "mcp", "collection", "catalog"]
